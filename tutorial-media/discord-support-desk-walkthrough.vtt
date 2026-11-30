@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.500
+A Trigger.dev webhook starts the run. A Discord approval lets it file the issue.
+
+00:00:03.500 --> 00:00:11.233
+A member uses /report to flag a delivery ID that changes on retry.
+
+00:00:11.233 --> 00:00:13.833
+The bot forwards a signed report event to Trigger.dev.
+
+00:00:13.833 --> 00:00:19.333
+The agent cites the retry guide and links a potentially related GitHub issue.
+
+00:00:19.333 --> 00:00:26.067
+After the docs and GitHub lookups, the run waits for a matching review decision.
+
+00:00:26.067 --> 00:00:29.733
+The reviewer checks the draft and clicks Approve.
+
+00:00:29.733 --> 00:00:35.200
+The signed decision reached the waiter. Targets shows “1 of 1 resumed.”
+
+00:00:35.200 --> 00:00:40.500
+The bot updates the original review with a GitHub preview and an issue link.
+
+00:00:40.500 --> 00:00:46.067
+Issue #2 contains the approved report, its source and the potentially related issue.
