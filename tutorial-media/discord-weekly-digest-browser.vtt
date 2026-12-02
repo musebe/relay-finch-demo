@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:01.500 --> 00:00:07.500
+In Trigger.dev Development, enter the start and end dates in support-digest and leave publish set to false.
+
+00:00:07.500 --> 00:00:18.500
+Run the test and scroll to Output. The preview finds three questions, four review drafts, zero open reviews and one filed issue.
+
+00:00:18.500 --> 00:00:30.000
+Open the original digest in Discord. It shows two review drafts because two more were recorded after that message was posted.
