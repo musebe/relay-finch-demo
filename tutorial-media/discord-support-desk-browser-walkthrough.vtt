@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:07.700
+Clone the public example and enter the project directory.
+
+00:00:07.800 --> 00:00:15.300
+Install the locked dependencies with npm ci.
+
+00:00:15.400 --> 00:00:23.650
+Run the local demo. It returns a ready receipt.
+Copy the environment template to .env.
+
+00:00:23.850 --> 00:00:29.000
+Create a new private text channel for the tutorial.
+
+00:00:29.050 --> 00:00:37.350
+Grant the Relay Finch Support bot access to the new channel.
+
+00:00:37.500 --> 00:00:43.100
+The onboarding task filters Discord app installs
+for the Application Authorized event.
+
+00:00:43.350 --> 00:00:47.750
+Discord shows the saved endpoint and the event subscription.
+
+00:00:47.950 --> 00:00:56.550
+Ask what the receiver should do after
+HTTP 429 with Retry-After set to 15 seconds.
+
+00:00:56.650 --> 00:01:02.850
+The preview bot answers from the retry guide
+and shows which delivery identifiers stay the same.
+
+00:01:03.200 --> 00:01:08.200
+An earlier model run shows the docs tool
+between two model calls.
+
+00:01:08.500 --> 00:01:16.300
+Report a retry that returned HTTP 204
+with a different delivery ID.
+
+00:01:16.450 --> 00:01:23.350
+The bot prepares a draft for a moderator.
+
+00:01:23.500 --> 00:01:28.100
+The report delivery’s Targets tab links
+to the discord-review run.
+
+00:01:28.250 --> 00:01:36.650
+Trigger.dev is waiting for the moderator's decision.
+
+00:01:36.850 --> 00:01:44.550
+Approve the draft in Discord.
+The card changes to Preview approved.
+
+00:01:44.650 --> 00:01:53.500
+The same run resumes and finishes in Trigger.dev.
+
+00:01:54.000 --> 00:01:59.550
+GitHub issue #2 shows the result
+of an earlier approval with filing enabled.
